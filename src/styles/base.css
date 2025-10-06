@@ -1,0 +1,35 @@
+@tailwind base;
+
+:root {
+  --color-bg: #f8fafc;
+  --color-primary: #0ea5e9;
+  --color-secondary: #06b6d4;
+  --color-accent: #f59e42;
+  --color-text: #0f172a;
+  --color-muted: #64748b;
+}
+
+html {
+  font-family: 'Inter', 'Open Sans', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+  min-height: 100vh;
+}
+
+@font-face {
+  font-family: "SUSE";
+  font-style: normal;
+  font-weight: 100 800;
+  font-display: swap;
+  src: url("../fonts/suse.woff2");
+}
+
+@font-face {
+  font-family: "Open Sans";
+  font-style: normal;
+  font-weight: 300 800;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("../fonts/open_sans.woff2");
+}
